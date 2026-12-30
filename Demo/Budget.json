@@ -1,0 +1,120 @@
+{
+ "meta": {
+  "wpy": 52,
+  "dpy": 365,
+  "wwpy": 47,
+  "wdpw": 5,
+  "mpy": 12
+ },
+ "groups": [
+  {
+   "name": "Wohnung",
+   "subs": [
+    {
+     "name": "Miete",
+     "items": [
+      {
+       "n": "Miete",
+       "b": 1500,
+       "p": "Monatlich",
+       "da": false
+      },
+      {
+       "n": "NKB",
+       "b": 250,
+       "p": "Monatlich",
+       "da": false
+      }
+     ]
+    },
+    {
+     "name": "Telecom",
+     "items": [
+      {
+       "n": "Swisscom Abo",
+       "b": 75,
+       "p": "Monatlich",
+       "da": false
+      },
+      {
+       "n": "Netflix",
+       "b": 25,
+       "p": "Monatlich",
+       "da": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Auto",
+   "subs": [
+    {
+     "name": "Fix-Kosten",
+     "items": [
+      {
+       "n": "Versicherung",
+       "b": 1200,
+       "p": "Jährlich",
+       "da": true
+      },
+      {
+       "n": "Strassenverkehrsabgaben",
+       "b": 500,
+       "p": "Jährlich",
+       "da": true
+      }
+     ]
+    },
+    {
+     "name": "Variable-Kosten",
+     "items": [
+      {
+       "n": "Betriebsstoffe",
+       "b": 125,
+       "p": "Monatlich",
+       "da": false
+      }
+     ]
+    },
+    {
+     "name": "Rückstellungen",
+     "items": [
+      {
+       "n": "Reparaturen",
+       "b": 50,
+       "p": "Monatlich",
+       "da": true
+      },
+      {
+       "n": "Pneus",
+       "b": 500,
+       "p": "Jährlich",
+       "da": true
+      },
+      {
+       "n": "Amortisation",
+       "b": 5000,
+       "p": "Jährlich",
+       "da": true
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "income": {
+  "monthly": [
+   {
+    "n": "Lohn",
+    "b": 5000
+   }
+  ],
+  "annual": [
+   {
+    "n": "13.er",
+    "b": 5000
+   }
+  ]
+ }
+}
