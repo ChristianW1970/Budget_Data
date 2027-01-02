@@ -1,0 +1,9 @@
+* : Sparkonto
+~ : keine Kategorie
+# : Budget
+
+
+05.FRZT.02.01_KLATRAEFF_UM* Klassentreffen @ Uster Märt
+05.FRZT.02.02_CHILBI_SOME*  Chilbi - sole me
+
+05.FRZT.03.02_SHT*          Shooting

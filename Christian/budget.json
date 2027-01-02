@@ -8,19 +8,19 @@
  },
  "groups": [
   {
-   "name": "00 - Admin",
+   "name": "00.ADMN",
    "subs": [
     {
-     "name": "00.01 - Bankgebühren",
+     "name": "00.ADMN.01_Bankgebuehren~",
      "items": [
       {
-       "n": "ZKB",
+       "n": "00.ADMN.01_ZKB",
        "b": 6,
        "p": "Monatlich",
        "da": false
       },
       {
-       "n": "UBS",
+       "n": "00.ADMN.01_UBS",
        "b": 9,
        "p": "Monatlich",
        "da": false
@@ -30,35 +30,40 @@
    ]
   },
   {
-   "name": "01 - Rest",
+   "name": "01.REST",
    "subs": [
     {
-     "name": "01.01 - Rest",
+     "name": "REST.01_Rest~",
      "items": [
       {
-       "n": "01.01.01 - Rest",
+       "n": "01.REST.01_Rest",
        "b": 700,
        "p": "Monatlich",
        "da": false
-      },
+      }
+     ]
+    },
+    {
+     "name": "01.REST.02_Kleingeschenke",
+     "items": [
       {
-       "n": "01.01.02 - Kleingeschenke",
+       "n": "Kleingeschenke",
        "b": 15,
        "p": "Monatlich",
-       "da": false
+       "da": true
       }
      ]
     }
    ]
   },
   {
-   "name": "02 - Kinder",
+   "name": "02.KNDR",
    "subs": [
     {
-     "name": "02.01 - Unterhalt",
+     "name": "02.KNDR.01_Unterhalt",
      "items": [
       {
-       "n": "02.01.01 - Unterhalt",
+       "n": "Gemeinschaftskonto",
        "b": 1000,
        "p": "Monatlich",
        "da": false
@@ -66,22 +71,22 @@
      ]
     },
     {
-     "name": "02.02 - Unterhalt Extended",
+     "name": "02.KNDR.02_Uht_Ext~",
      "items": [
       {
-       "n": "02.02.01 - Kleider & Schuhe",
+       "n": "02.KNDR.02.01_KuS",
        "b": 25,
        "p": "Monatlich",
        "da": true
       },
       {
-       "n": "02.02.02 - Rauchen",
+       "n": "02.KNDR.02.02_Rauchen",
        "b": 100,
        "p": "Monatlich",
        "da": false
       },
       {
-       "n": "02.02.03 - Kosmetika",
+       "n": "02.KNDR.02.03_Kosmetika",
        "b": 0,
        "p": "Monatlich",
        "da": false
@@ -89,7 +94,7 @@
      ]
     },
     {
-     "name": "02.03.A - Geschenke.Geburri*",
+     "name": "02.KNDR.03.A_Gesch.Geb*",
      "items": [
       {
        "n": "Tracy",
@@ -112,7 +117,7 @@
      ]
     },
     {
-     "name": "02.03.B - Geschenke.Weihnachten*",
+     "name": "02.KNDR.03.B_Gesch.Weih*",
      "items": [
       {
        "n": "Tracy",
@@ -135,7 +140,7 @@
      ]
     },
     {
-     "name": "02.04 - Social Events",
+     "name": "02.KNDR.04_SocialEvents~",
      "items": [
       {
        "n": "02.04.01 - Dinner @ Sonntagabend",
@@ -150,7 +155,7 @@
        "da": true
       },
       {
-       "n": "02.04.03 - Social Events*",
+       "n": "02.KNDR.04.03_SOCIAL_EVENTS*",
        "b": 50,
        "p": "Monatlich",
        "da": true
@@ -164,7 +169,7 @@
      ]
     },
     {
-     "name": "02.05 - Chilbibatzen*",
+     "name": "02.KNDR.05_Chilbibatzen*",
      "items": [
       {
        "n": "02.05.01 - Wädi (3 Kinder & ich)",
@@ -187,7 +192,7 @@
      ]
     },
     {
-     "name": "02.06 - Bildung*",
+     "name": "02.KNDR.06_Bildung*",
      "items": [
       {
        "n": "02.06.01 - Tracy",
@@ -206,61 +211,61 @@
    ]
   },
   {
-   "name": " 03 - Auto",
+   "name": " 03.AUTO",
    "subs": [
     {
-     "name": "03.01 - Fixe Kosten",
+     "name": "03.AUTO.01_ Fixkosten~",
      "items": [
       {
-       "n": "03.01.01* - Versicherung (Haftplicht & Kasko)",
+       "n": "03.AUTO.01.01_Versicherung*",
        "b": 1840,
        "p": "Jährlich",
        "da": true
       },
       {
-       "n": "03.01.02* - Gebühren (Strassi)",
+       "n": "03.AUTO.01.02_Gebuehren*",
        "b": 720,
        "p": "Jährlich",
        "da": true
       },
       {
-       "n": "03.01.03* - Vignetten (2x)",
+       "n": "03.AUTO.01.03_Vignetten*",
        "b": 80,
        "p": "Jährlich",
        "da": true
       },
       {
-       "n": "03.01.04* - Bussen",
+       "n": "03.AUTO.01.04_Bussen*",
        "b": 100,
        "p": "Jährlich",
        "da": true
       },
       {
-       "n": "03.01.05* - Kleinmaterial - Beide",
+       "n": "03.AUTO.01.05_Kleinmaterial*",
        "b": 120,
        "p": "Jährlich",
        "da": true
       },
       {
-       "n": "03.01.06* - TCS - Mitgliedschaft",
+       "n": "03.AUTO.01.06_TCS*",
        "b": 120,
        "p": "Jährlich",
        "da": true
       },
       {
-       "n": "03.01.07* - Vorführen - BMW",
+       "n": "03.AUTO.01.07_Vorfuehren_BMW*",
        "b": 60,
        "p": "Jährlich",
        "da": true
       },
       {
-       "n": "03.01.08* - Vorführen - Golf",
+       "n": "03.AUTO.01.08_Vorfuehren_Golf*",
        "b": 60,
        "p": "Jährlich",
        "da": true
       },
       {
-       "n": "03.01.09* - BMW - Connect",
+       "n": "03.AUTO.01.09_BMW_Conenct*",
        "b": 190,
        "p": "Jährlich",
        "da": true
@@ -268,64 +273,64 @@
      ]
     },
     {
-     "name": "03.02 - km - Abhänige Kosten",
+     "name": "03.AUTO.02_VariableKosten",
      "items": [
       {
-       "n": "03.02.01 - Betriebstoffe - BMW",
+       "n": "03.AUTO.02.01_Betriebstoffe_BMW",
        "b": 250,
        "p": "Monatlich",
        "da": false
       },
       {
-       "n": "03.02.02 - Betriebstoffe - Golf",
+       "n": "03.AUTO.02.02_Betriebstoffe_Golf",
        "b": 200,
        "p": "Monatlich",
        "da": false
       },
       {
-       "n": "03.02.03* - Reifen - BMW",
+       "n": "03.AUTO.02.03_Reifen_BMW*",
        "b": 30,
        "p": "Monatlich",
        "da": true
       },
       {
-       "n": "03.02.04* - Reifen - Golf",
+       "n": "03.AUTO.02.04_Reifen_Golf*",
        "b": 30,
        "p": "Monatlich",
        "da": true
       },
       {
-       "n": "03.02.05* - Service - BMW",
+       "n": "03.AUTO.02.05_Service_BMW*",
        "b": 75,
        "p": "Monatlich",
        "da": true
       },
       {
-       "n": "03.02.06* - Service - Golf",
+       "n": "03.AUTO.02.06_Service_Golf*",
        "b": 50,
        "p": "Monatlich",
        "da": true
       },
       {
-       "n": "03.02.07* - Reinigung - BMW",
+       "n": "03.AUTO.02.07_Reinig_BMW*",
        "b": 300,
        "p": "Jährlich",
        "da": true
       },
       {
-       "n": "03.02.08* - Reinigung - Golf",
+       "n": "03.AUTO.02.08_Reinig_Golf*",
        "b": 150,
        "p": "Jährlich",
        "da": true
       },
       {
-       "n": "03.02.09* - Scheibenwischer - BMW",
+       "n": "03.AUTO.02.09_ScheiWisch_BMW*",
        "b": 70,
        "p": "Jährlich",
        "da": true
       },
       {
-       "n": "03.02.10* - Scheibenwischer - Golf",
+       "n": "03.AUTO.02.10_ScheiWisch_Golf*",
        "b": 70,
        "p": "Jährlich",
        "da": true
@@ -335,10 +340,10 @@
    ]
   },
   {
-   "name": "04 - Gesundheit",
+   "name": "04.GSND",
    "subs": [
     {
-     "name": "04.01 - VOR-Sorge",
+     "name": "04.GSND.01_VORsorge*",
      "items": [
       {
        "n": "Massagen",
@@ -349,16 +354,16 @@
      ]
     },
     {
-     "name": "04.02 - Krankenkasse",
+     "name": "04.GSND.02_KK~",
      "items": [
       {
-       "n": "Prämien",
+       "n": "04.GSND.02.01_Praemien*",
        "b": 460.05,
        "p": "Monatlich",
        "da": false
       },
       {
-       "n": "Franchising",
+       "n": "04.GSND.02.02_Franchising*",
        "b": 125,
        "p": "Monatlich",
        "da": true
@@ -366,16 +371,16 @@
      ]
     },
     {
-     "name": "04.03 - Sport",
+     "name": "04.GSND.03_Sport",
      "items": [
       {
-       "n": "Badi Abo",
+       "n": "04.GSND.03.01_BadiAbo*",
        "b": 120,
        "p": "Jährlich",
        "da": true
       },
       {
-       "n": "Velos - Pauschal",
+       "n": "04.GSND.03.02_BICYCL*",
        "b": 400,
        "p": "Jährlich",
        "da": true
@@ -383,16 +388,16 @@
      ]
     },
     {
-     "name": "04.04 - Coiffeur & Kosmetik",
+     "name": "04.GSND.04_COIFF_KSMTK*",
      "items": [
       {
-       "n": "Coiffeur",
+       "n": "04.GSND.04.01_COIFF",
        "b": 35,
        "p": "Monatlich",
        "da": true
       },
       {
-       "n": "Haarweg",
+       "n": "04.GSND.04.02_KSMTK",
        "b": 210,
        "p": "Jährlich",
        "da": true
@@ -400,18 +405,18 @@
      ]
     },
     {
-     "name": "04.05 - Nahrungsmittelergänzung",
+     "name": "04.GSND.05_NHRNUNG*",
      "items": [
       {
        "n": "Ketogene",
-       "b": 75,
+       "b": 35,
        "p": "Monatlich",
        "da": true
       }
      ]
     },
     {
-     "name": "04.06 - Rest",
+     "name": "04.GSND.06_Rest*",
      "items": [
       {
        "n": "Rest",
@@ -424,19 +429,19 @@
    ]
   },
   {
-   "name": "05 - Freizeit",
+   "name": "05.FRZT",
    "subs": [
     {
-     "name": "05.01 - E & T",
+     "name": "05.FRZT.01_EuT",
      "items": [
       {
-       "n": "Sponi Coffee & Snacks",
+       "n": "05.FRZT.01.01_SPNT_COFF#",
        "b": 20,
        "p": "Wöchentlich",
        "da": false
       },
       {
-       "n": "Fine Dining",
+       "n": "05.FRZT.01.02_FIN_DIN*",
        "b": 45,
        "p": "Monatlich",
        "da": true
@@ -444,28 +449,28 @@
      ]
     },
     {
-     "name": "05.02 - Entertainment",
+     "name": "05.FRZT.02_ENTTMNT",
      "items": [
       {
-       "n": "Klassentreffen @ Uster Märt",
+       "n": "05.FRZT.02.01_KLATRAEFF_UM*",
        "b": 100,
        "p": "Jährlich",
        "da": true
       },
       {
-       "n": "Chilbi (solo me)",
+       "n": "05.FRZT.02.02_CHILBI_SOME*",
        "b": 50,
        "p": "Jährlich",
        "da": true
       },
       {
-       "n": "Music",
+       "n": "05.FRZT.02.03_MUSIK*",
        "b": 100,
        "p": "Jährlich",
        "da": true
       },
       {
-       "n": "Kino etc.",
+       "n": "05.FRZT.02.04_KINO*",
        "b": 75,
        "p": "Jährlich",
        "da": true
@@ -473,56 +478,56 @@
      ]
     },
     {
-     "name": "05.03 - Reset",
+     "name": "05.FRZT.03_Rest",
      "items": [
       {
-       "n": "ÖV",
+       "n": "05.FRZT.03.01_OeV*",
        "b": 15,
        "p": "Monatlich",
        "da": true
       },
       {
-       "n": "Shooting",
-       "b": null,
+       "n": "05.FRZT.03.02_SHT*",
+       "b": 0,
        "p": "Monatlich",
-       "da": false
+       "da": true
       }
      ]
     }
    ]
   },
   {
-   "name": "06 - Wohnung",
+   "name": "06.WHNG",
    "subs": [
     {
-     "name": "06.01 - Fixe Kosten",
+     "name": "06.WHNG.01_Fixekosten~",
      "items": [
       {
-       "n": "Verwaltung komplett",
+       "n": "06.WHNG.01.01_VERWLT*",
        "b": 1150,
        "p": "Monatlich",
        "da": true
       },
       {
-       "n": "serafe",
+       "n": "06.WHNG.01.02_serafe*",
        "b": 320,
        "p": "Jährlich",
        "da": true
       },
       {
-       "n": "Versicherung",
+       "n": "06.WHNG.01.03_VERSICH*",
        "b": 780,
        "p": "Jährlich",
        "da": true
       },
       {
-       "n": "Hypothek",
+       "n": "06.WHNG.01.04_HYPOTK",
        "b": 320,
        "p": "Monatlich",
        "da": false
       },
       {
-       "n": "Aussenreinigung",
+       "n": "06.WHNG.01.05_RNGUNG*",
        "b": 10,
        "p": "Monatlich",
        "da": true
@@ -625,7 +630,7 @@
    ]
   },
   {
-   "name": "07 - K & S",
+   "name": "07.KLSC",
    "subs": [
     {
      "name": "Kleider & Schuhe 01",
@@ -653,7 +658,7 @@
    ]
   },
   {
-   "name": "08 - Steuern",
+   "name": "08.STRN",
    "subs": [
     {
      "name": "Steuern - 01",
@@ -675,7 +680,7 @@
    ]
   },
   {
-   "name": "09 - Ferien",
+   "name": "09.HOLY",
    "subs": [
     {
      "name": "09.01 - mySelf",
@@ -736,7 +741,7 @@
    ]
   },
   {
-   "name": "10 - Beruf",
+   "name": "10.BERF",
    "subs": [
     {
      "name": "10.01 - Verpflegung",
@@ -791,7 +796,7 @@
    ]
   },
   {
-   "name": "11 - Vorsorge",
+   "name": "11.VRSG",
    "subs": [
     {
      "name": "11.01 - 3. Säulen",
@@ -824,7 +829,7 @@
    ]
   },
   {
-   "name": "12 - Spenden",
+   "name": "12.SPND",
    "subs": [
     {
      "name": "12.01 - Spenden",
@@ -852,7 +857,7 @@
    ]
   },
   {
-   "name": "13 - Bildung",
+   "name": "13.BILD",
    "subs": [
     {
      "name": "13.00 - Bildung",
@@ -880,7 +885,7 @@
    ]
   },
   {
-   "name": "14 - Werkstatt",
+   "name": "14.WRKS",
    "subs": [
     {
      "name": "14.00 - Werkstatt",
@@ -908,7 +913,7 @@
    ]
   },
   {
-   "name": "16 - Investments",
+   "name": "16.INVS",
    "subs": [
     {
      "name": "16.00 - Investments",
