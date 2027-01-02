@@ -33,19 +33,19 @@
    "name": "01 - Rest",
    "subs": [
     {
-     "name": "Rest",
+     "name": "01.01 - Rest",
      "items": [
       {
-       "n": "01.01 - Rest",
+       "n": "01.01.01 - Rest",
        "b": 700,
        "p": "Monatlich",
        "da": false
       },
       {
-       "n": "01.02 - Kleingeschenke",
+       "n": "01.01.02 - Kleingeschenke",
        "b": 15,
        "p": "Monatlich",
-       "da": true
+       "da": false
       }
      ]
     }
@@ -58,7 +58,7 @@
      "name": "02.01 - Unterhalt",
      "items": [
       {
-       "n": "Unterhalt",
+       "n": "02.01.01 - Unterhalt",
        "b": 1000,
        "p": "Monatlich",
        "da": false
@@ -69,19 +69,19 @@
      "name": "02.02 - Unterhalt Extended",
      "items": [
       {
-       "n": "Kleider & Schuhe",
+       "n": "02.02.01 - Kleider & Schuhe",
        "b": 25,
        "p": "Monatlich",
        "da": true
       },
       {
-       "n": "Rauchen",
+       "n": "02.02.02 - Rauchen",
        "b": 100,
        "p": "Monatlich",
        "da": false
       },
       {
-       "n": "Kosmetika",
+       "n": "02.02.03 - Kosmetika",
        "b": 0,
        "p": "Monatlich",
        "da": false
@@ -89,40 +89,45 @@
      ]
     },
     {
-     "name": "02.03 - Geschenke",
+     "name": "02.03.A - Geschenke.Geburri*",
      "items": [
       {
-       "n": "Tracy - Geburri",
+       "n": "Tracy",
        "b": 100,
        "p": "Jährlich",
        "da": true
       },
       {
-       "n": "Markus - Geburri",
+       "n": "Markus",
        "b": 100,
        "p": "Jährlich",
        "da": true
       },
       {
-       "n": "Samira - Geburri",
+       "n": "Samira",
        "b": 50,
        "p": "Jährlich",
        "da": true
-      },
+      }
+     ]
+    },
+    {
+     "name": "02.03.B - Geschenke.Weihnachten*",
+     "items": [
       {
-       "n": "Markus - Weihnachten",
+       "n": "Tracy",
        "b": 100,
        "p": "Jährlich",
        "da": true
       },
       {
-       "n": "Tracy - Weihnachten",
+       "n": "Markus",
        "b": 100,
        "p": "Jährlich",
        "da": true
       },
       {
-       "n": "Samira - Weihnachten",
+       "n": "Samira",
        "b": 50,
        "p": "Jährlich",
        "da": true
@@ -133,25 +138,25 @@
      "name": "02.04 - Social Events",
      "items": [
       {
-       "n": "Dinner @ Sonntagabend",
+       "n": "02.04.01 - Dinner @ Sonntagabend",
        "b": 150,
        "p": "Monatlich",
        "da": false
       },
       {
-       "n": "Delivery/Pizza Service",
+       "n": "02.04.02 - Pizza/Delivery*",
        "b": 50,
        "p": "Monatlich",
        "da": true
       },
       {
-       "n": "Social Events",
+       "n": "02.04.03 - Social Events*",
        "b": 50,
        "p": "Monatlich",
        "da": true
       },
       {
-       "n": "ÖV",
+       "n": "02.04.04 - ÖV",
        "b": null,
        "p": "Monatlich",
        "da": false
@@ -159,22 +164,22 @@
      ]
     },
     {
-     "name": "02.05 - Chilbibatzen",
+     "name": "02.05 - Chilbibatzen*",
      "items": [
       {
-       "n": "Wädi (3 Kinder & ich)",
+       "n": "02.05.01 - Wädi (3 Kinder & ich)",
        "b": 100,
        "p": "Jährlich",
        "da": true
       },
       {
-       "n": "Uster Märt - Tracy",
+       "n": "02.05.02 - Uster Märt - Tracy",
        "b": 25,
        "p": "Jährlich",
        "da": true
       },
       {
-       "n": "Uster Märt - Markus",
+       "n": "02.05.03 - Uster Märt - Markus",
        "b": 25,
        "p": "Jährlich",
        "da": true
@@ -182,16 +187,16 @@
      ]
     },
     {
-     "name": "02.06 - Bildung",
+     "name": "02.06 - Bildung*",
      "items": [
       {
-       "n": "Karin",
+       "n": "02.06.01 - Tracy",
        "b": 10,
        "p": "Monatlich",
        "da": true
       },
       {
-       "n": "Markus",
+       "n": "02.06.02 - Markus",
        "b": 10,
        "p": "Monatlich",
        "da": true
@@ -207,55 +212,55 @@
      "name": "03.01 - Fixe Kosten",
      "items": [
       {
-       "n": "Haftplicht- & Kasko-Versicherung",
+       "n": "03.01.01* - Versicherung (Haftplicht & Kasko)",
        "b": 1840,
        "p": "Jährlich",
        "da": true
       },
       {
-       "n": "Strassenverkehrsabgaben",
+       "n": "03.01.02* - Gebühren (Strassi)",
        "b": 720,
        "p": "Jährlich",
        "da": true
       },
       {
-       "n": "Vignetten (2x)",
+       "n": "03.01.03* - Vignetten (2x)",
        "b": 80,
        "p": "Jährlich",
        "da": true
       },
       {
-       "n": "Bussen",
+       "n": "03.01.04* - Bussen",
        "b": 100,
        "p": "Jährlich",
        "da": true
       },
       {
-       "n": "Kleinmaterial - Beide",
+       "n": "03.01.05* - Kleinmaterial - Beide",
        "b": 120,
        "p": "Jährlich",
        "da": true
       },
       {
-       "n": "TCS - Mitgliedschaft",
+       "n": "03.01.06* - TCS - Mitgliedschaft",
        "b": 120,
        "p": "Jährlich",
        "da": true
       },
       {
-       "n": "Vorführen - BMW",
+       "n": "03.01.07* - Vorführen - BMW",
        "b": 60,
        "p": "Jährlich",
        "da": true
       },
       {
-       "n": "Vorführen - Golf",
+       "n": "03.01.08* - Vorführen - Golf",
        "b": 60,
        "p": "Jährlich",
        "da": true
       },
       {
-       "n": "BMW - Connect",
+       "n": "03.01.09* - BMW - Connect",
        "b": 190,
        "p": "Jährlich",
        "da": true
@@ -266,61 +271,61 @@
      "name": "03.02 - km - Abhänige Kosten",
      "items": [
       {
-       "n": "Betriebstoffe - BMW",
+       "n": "03.02.01 - Betriebstoffe - BMW",
        "b": 250,
        "p": "Monatlich",
        "da": false
       },
       {
-       "n": "Betriebstoffe - Golf",
+       "n": "03.02.02 - Betriebstoffe - Golf",
        "b": 200,
        "p": "Monatlich",
        "da": false
       },
       {
-       "n": "Reifen - BMW",
+       "n": "03.02.03* - Reifen - BMW",
        "b": 30,
        "p": "Monatlich",
        "da": true
       },
       {
-       "n": "Reifen - Golf",
+       "n": "03.02.04* - Reifen - Golf",
        "b": 30,
        "p": "Monatlich",
        "da": true
       },
       {
-       "n": "Service - BMW",
+       "n": "03.02.05* - Service - BMW",
        "b": 75,
        "p": "Monatlich",
        "da": true
       },
       {
-       "n": "Service - Golf",
+       "n": "03.02.06* - Service - Golf",
        "b": 50,
        "p": "Monatlich",
        "da": true
       },
       {
-       "n": "Reinigung - BMW",
+       "n": "03.02.07* - Reinigung - BMW",
        "b": 300,
        "p": "Jährlich",
        "da": true
       },
       {
-       "n": "Reinigung - Golf",
+       "n": "03.02.08* - Reinigung - Golf",
        "b": 150,
        "p": "Jährlich",
        "da": true
       },
       {
-       "n": "Scheibenwischer - BMW",
+       "n": "03.02.09* - Scheibenwischer - BMW",
        "b": 70,
        "p": "Jährlich",
        "da": true
       },
       {
-       "n": "Scheibenwischer - Golf",
+       "n": "03.02.10* - Scheibenwischer - Golf",
        "b": 70,
        "p": "Jährlich",
        "da": true
@@ -620,7 +625,7 @@
    ]
   },
   {
-   "name": "07 - Kleider & Schuhe",
+   "name": "07 - K & S",
    "subs": [
     {
      "name": "Kleider & Schuhe 01",
@@ -925,11 +930,6 @@
    {
     "n": "Kinderzulagen",
     "b": 240
-   },
-   {
-    "n": "PP",
-    "b": 150,
-    "off": true
    }
   ],
   "annual": [
